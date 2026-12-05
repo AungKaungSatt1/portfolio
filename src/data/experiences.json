@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "photo": "Hackathon.png",
+        "name_and_date": "BuildWithAiKL Hackathon || 15-05-2026",
+        "role": "Frontend Developer",
+        "description": "Worked as a Frontend Developer. I had to evaluate on UI design and how it will affect to the users.",
+        "highlights": [
+            "Write the code for Frontend using React and TailwindCSS",
+            "Fast delivery in clean and simple UI",
+            "Take initiative in UI design"
+        ]
+    },
+    {
+        "id": 2,
+        "photo": "",
+        "name_and_date": "Web Dev @ NEOS || 15-05-2026",
+        "role": "Web Developer @ NEOS",
+        "description": "My Role is to keep in charge of making the website for NEOS.",
+        "highlights": [
+            "Make the UI with HTML, TailwindCSS, Vanilla Javascript with Vercel for deployment",
+            "Manage my time to finish each task within a week",
+            "Make sure the UI is responsive",
+            "Ensure that the UX standards are met"
+        ]
+    },
+    {
+        "id": 3,
+        "role": "CSGURU @ Teleborts",
+        "description": "As a CSGURU, I have to ensure that the students understand the topic well while maintaining a fun and engaging classroom.",
+        "highlights": [
+            "Have to teach Website Development Course via Blocks",
+            "Learn to be more patient",
+            "Get new knowledge by teaching Mobile Development course",
+            "Get a deeper dive into React-Native"
+        ]
+    }
+]

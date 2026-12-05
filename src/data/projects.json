@@ -1,0 +1,69 @@
+[
+    {
+        "id": 1,
+        "photo": "Easy_Recipes.png",
+        "name": "Easy Recipes",
+        "description": "Easy Recipes is a web application that allows users to search for recipes based on ingredients they have at home. It provides a simple and intuitive interface for users to find recipes quickly and easily.",
+        "techstacks": [
+            "React.png",
+            "TailwindCSS.png",
+            "ExpressJS.png",
+            "MongoDB.png"
+        ],
+        "highlights": [
+            "Implemented a search functionality that allows users to find recipes based on ingredients they have at home.",
+            "Designed a responsive and user-friendly interface using React and TailwindCSS.",
+            "Developed a backend API using ExpressJS and MongoDB to handle recipe data.",
+            "Used websocket to provide real-time updates for recipe searches and user interactions."
+        ],
+        "github": ""
+    },
+    {
+        "id": 2,
+        "photo": "",
+        "name": "Social Media App",
+        "description": "A social media application that allows users to create profiles, post updates, and connect with friends. The app features a news feed, real-time message system, and user authentication.",
+        "techstacks": [
+            "React.png",
+            "TailwindCSS.png",
+            "ExpressJS.png",
+            "MongoDB.png",
+            "ShadCN.png"
+        ],
+        "highlights": [
+            "Implemented user authentication and authorization using JWT and bcrypt.",
+            "Developed a real-time messaging system using WebSockets.",
+            "Created a responsive and visually appealing user interface using React, TailwindCSS and ShadCN-UI.",
+            "Designed and implemented a scalable backend architecture using ExpressJS and MongoDB."
+        ],
+        "github": ""
+    },
+    {
+        "id": 3,
+        "photo": "",
+        "name": "Next Movies",
+        "description": "A movie database application that allows users to search for movies, view details, and create watchlists. The app features a responsive design and integrates with an external movie API.",
+        "techstacks": ["NextJS.png", "TailwindCSS.png", "TMDB.png"],
+        "highlights": [
+            "Created a responsive and user-friendly interface using NextJS and TailwindCSS.",
+            "Integrated with the TMDB API to fetch movie data and display it in the application.",
+            "Implemented a watchlist feature that allows users to save their favorite movies for later viewing.",
+            "Optimized the application for performance and SEO using NextJS features like server-side rendering and static site generation."
+        ],
+        "github": ""
+    },
+    {
+        "id": 4,
+        "photo": "",
+        "name": "Portfolio Website",
+        "description": "A personal portfolio website that showcases my projects, skills, and experience. The website features a clean and modern design, with sections for about me, projects, and contact information.",
+        "techstacks": ["React.png", "TailwindCSS.png", "Github Pages.png"],
+        "highlights": [
+            "The Interface featured simple and luxurious design with a focus on user experience.",
+            "Implemented a responsive design that works well on both desktop and mobile devices.",
+            "Showcased my projects and skills in a visually appealing way using React and TailwindCSS.",
+            "Deployed the website using Github Pages for easy access and sharing."
+        ],
+        "github": ""
+    }
+]

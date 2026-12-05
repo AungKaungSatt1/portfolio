@@ -1,0 +1,89 @@
+import CarouselItem from "../components/CarouselItem";
+import data from "../data/experiences.json";
+
+export default function About() {
+    return (
+        <>
+            <section className="sticky z-10">
+                <div
+                    className="h-25 bg-(--secondary-color)"
+                    style={{
+                        borderTopLeftRadius: "100%",
+                        borderTopRightRadius: "100%",
+                    }}
+                ></div>
+                <div className="h-173 bg-(--secondary-color) flex justify-center items-center flex-col">
+                    <h1 className="text-[3.5em]/[1.5em] text-center w-[80%] text-white h-[70%]">
+                        Build <strong>Reliable and Trust-worthy</strong>{" "}
+                        Innovation with <strong>Engaging and Simple</strong>{" "}
+                        Interfaces for accessiblity for <strong>All</strong>
+                    </h1>
+                    <div className="whitespace-nowrap overflow-hidden text-white bg-(--primary-color) backdrop-opacity-80 w-[30em] items-center justify-center">
+                        <div className="*:object-contain group *:inline-block">
+                            <img
+                                src="/skill_images/React.png"
+                                alt="React Icon"
+                            />
+                            <img
+                                src="/skill_images/TailwindCSS.png"
+                                alt="TailwindCSS Icon"
+                            />
+                            <img
+                                src="/skill_images/ExpressJS.png"
+                                alt="ExpressJS Icon"
+                            />
+                            <img
+                                src="/skill_images/MongoDB.png"
+                                alt="MongoDB Icon"
+                            />
+                        </div>
+                        <div
+                            aria-hidden
+                            className="*:object-contain group *:inline-block"
+                        >
+                            <img
+                                src="/skill_images/React.png"
+                                alt="React Icon"
+                            />
+                            <img
+                                src="/skill_images/TailwindCSS.png"
+                                alt="TailwindCSS Icon"
+                            />
+                            <img
+                                src="/skill_images/ExpressJS.png"
+                                alt="ExpressJS Icon"
+                            />
+                            <img
+                                src="/skill_images/MongoDB.png"
+                                alt="MongoDB Icon"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section className="bg-(--additional-color-2) h-[35.25em] text-white relative z-20 ">
+                <div
+                    className="flex justify-between w-[90%]"
+                    style={{ padding: "30px", margin: "auto" }}
+                >
+                    <h1 className="stylish-title text-[1.8em]">Experiences</h1>
+                    <p>Milestones</p>
+                </div>
+                <h1 className="stroked-text">Experiences</h1>
+                <div className="absolute inset-x-0 w-full overflow-x-auto scrollbar-hide">
+                    <div
+                        className="flex w-max min-w-full gap-10 text-black"
+                        style={{ paddingInline: "5%" }}
+                    >
+                        {data.map((experience) => (
+                            <CarouselItem
+                                key={experience.id}
+                                data={experience}
+                            />
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </>
+    );
+}

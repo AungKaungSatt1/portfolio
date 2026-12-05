@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+}
+
+.bullet {
+    list-style-type: disc;
+}
+
+@font-fact {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.stylish-title {
+    font-family: "Libre Caslon Condensed", serif;
+    font-weight: 400;
+}
+
+body {
+    background-color: var(--primary-color);
+    font-size: 21px;
+    line-height: 26px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #e7eff6;
+    --secondary-color: #63ace5;
+    --additional-color: #005b96;
+    --additional-color-2: #03396c;
+    --border-color: #adcbe3;
+    --primary-color-blur: rgba(231, 239, 246, 0.7);
+}
+
+.group {
+    display: inline-flex;
+    gap: 1em;
+    animation: run 5s infinite linear;
+    margin-left: 30px;
+}
+
+@keyframes run {
+    from {
+        transform: translateX(0%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.stroked-text {
+    font-size: 10em;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 800;
+    -webkit-text-stroke-color: #fff;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari and Opera */
+}
