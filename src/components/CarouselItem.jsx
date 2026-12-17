@@ -25,7 +25,11 @@ export default function CarouselItem({ data }) {
                     ))}
                 </div>
             </div>
-            <img src={`/experiences_images/${data.photo}`} alt="Hackathon" />
+            <img
+                className="object-cover w-92.5 h-139.75"
+                src={`/experiences_images/${data.photo}`}
+                alt={`${data.photo}`}
+            />
         </div>
     );
 }

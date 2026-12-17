@@ -9,6 +9,8 @@ export default function ProjectCard({ project, index, projectsLength }) {
                 paddingBottom: "100px",
                 marginInline: "auto",
             }}
+            data-aos="fade-up"
+            data-aos-duration={1000}
         >
             <div
                 className="flex gap-10"
@@ -20,6 +22,10 @@ export default function ProjectCard({ project, index, projectsLength }) {
                             src={`/projects_images/${project.photo}`}
                             alt={project.name}
                             className="w-full"
+                            style={{
+                                marginBottom: "60px",
+                                borderRadius: "10px",
+                            }}
                         />
                     )}
                     <div className="flex flex-col justify-between w-full">
@@ -36,7 +42,6 @@ export default function ProjectCard({ project, index, projectsLength }) {
                             </span>
                         </div>
                     </div>
-                    <div className="w-full border"></div>
                 </div>
                 <div
                     className="w-full flex flex-col justify-between
@@ -71,7 +76,9 @@ export default function ProjectCard({ project, index, projectsLength }) {
                         }}
                     >
                         {project.highlights.map((highlight, index) => (
-                            <li key={index}>{highlight}</li>
+                            <li className="text-[16px]" key={index}>
+                                {highlight}
+                            </li>
                         ))}
                     </ul>
                     <button

@@ -1,7 +1,7 @@
 [
     {
         "id": 1,
-        "photo": "Hackathon.png",
+        "photo": "Hackathon.webp",
         "name_and_date": "BuildWithAiKL Hackathon || 15-05-2026",
         "role": "Frontend Developer",
         "description": "Worked as a Frontend Developer. I had to evaluate on UI design and how it will affect to the users.",
@@ -13,7 +13,7 @@
     },
     {
         "id": 2,
-        "photo": "",
+        "photo": "NEOS.webp",
         "name_and_date": "Web Dev @ NEOS || 15-05-2026",
         "role": "Web Developer @ NEOS",
         "description": "My Role is to keep in charge of making the website for NEOS.",
@@ -26,6 +26,8 @@
     },
     {
         "id": 3,
+        "photo": "Telebort.webp",
+        "name_and_date": "CSGURU @ Teleborts || 15-05-2026",
         "role": "CSGURU @ Teleborts",
         "description": "As a CSGURU, I have to ensure that the students understand the topic well while maintaining a fun and engaging classroom.",
         "highlights": [

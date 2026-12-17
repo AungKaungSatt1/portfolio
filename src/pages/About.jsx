@@ -1,4 +1,5 @@
 import CarouselItem from "../components/CarouselItem";
+import ScrambleText from "../components/ScrambleText";
 import data from "../data/experiences.json";
 
 export default function About() {
@@ -13,10 +14,22 @@ export default function About() {
                     }}
                 ></div>
                 <div className="h-173 bg-(--secondary-color) flex justify-center items-center flex-col">
-                    <h1 className="text-[3.5em]/[1.5em] text-center w-[80%] text-white h-[70%]">
-                        Build <strong>Reliable and Trust-worthy</strong>{" "}
-                        Innovation with <strong>Engaging and Simple</strong>{" "}
-                        Interfaces for accessiblity for <strong>All</strong>
+                    <h1 className="text-[3.2em]/[1.5em] text-center w-[80%] text-white h-[70%]">
+                        <ScrambleText prop_text={"Build"} />{" "}
+                        <strong>
+                            <ScrambleText
+                                prop_text={"Reliable and Trust-worthy"}
+                            />
+                        </strong>
+                        <ScrambleText prop_text={"Innovation with"} />{" "}
+                        <strong>
+                            <ScrambleText prop_text={"Engaging and Simple"} />
+                        </strong>{" "}
+                        <ScrambleText prop_text={"Interfaces for"} />{" "}
+                        <ScrambleText prop_text={"accessibility for"} />{" "}
+                        <strong>
+                            <ScrambleText prop_text={"All"} />
+                        </strong>
                     </h1>
                     <div className="whitespace-nowrap overflow-hidden text-white bg-(--primary-color) backdrop-opacity-80 w-[30em] items-center justify-center">
                         <div className="*:object-contain group *:inline-block">
@@ -70,7 +83,13 @@ export default function About() {
                     <p>Milestones</p>
                 </div>
                 <h1 className="stroked-text">Experiences</h1>
-                <div className="absolute inset-x-0 w-full overflow-x-auto scrollbar-hide">
+                <div
+                    className="absolute inset-x-0 w-full overflow-x-auto scrollbar-hide"
+                    data-aos="fade-up"
+                    data-aos-delay="300"
+                    data-aos-duration="1000"
+                    data-aos-easing="ease-in-out"
+                >
                     <div
                         className="flex w-max min-w-full gap-10 text-black"
                         style={{ paddingInline: "5%" }}

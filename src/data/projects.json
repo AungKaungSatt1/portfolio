@@ -8,7 +8,8 @@
             "React.png",
             "TailwindCSS.png",
             "ExpressJS.png",
-            "MongoDB.png"
+            "MongoDB.png",
+            "Docker.png"
         ],
         "highlights": [
             "Implemented a search functionality that allows users to find recipes based on ingredients they have at home.",
@@ -20,7 +21,7 @@
     },
     {
         "id": 2,
-        "photo": "",
+        "photo": "Social.png",
         "name": "Social Media App",
         "description": "A social media application that allows users to create profiles, post updates, and connect with friends. The app features a news feed, real-time message system, and user authentication.",
         "techstacks": [
@@ -28,7 +29,8 @@
             "TailwindCSS.png",
             "ExpressJS.png",
             "MongoDB.png",
-            "ShadCN.png"
+            "ShadCN.png",
+            "Docker.png"
         ],
         "highlights": [
             "Implemented user authentication and authorization using JWT and bcrypt.",
@@ -40,7 +42,7 @@
     },
     {
         "id": 3,
-        "photo": "",
+        "photo": "Next_Movies.png",
         "name": "Next Movies",
         "description": "A movie database application that allows users to search for movies, view details, and create watchlists. The app features a responsive design and integrates with an external movie API.",
         "techstacks": ["NextJS.png", "TailwindCSS.png", "TMDB.png"],
