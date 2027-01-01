@@ -1,20 +1,21 @@
 [
     {
         "id": 1,
-        "photo": "Hackathon.webp",
-        "name_and_date": "BuildWithAiKL Hackathon || 15-05-2026",
-        "role": "Frontend Developer",
-        "description": "Worked as a Frontend Developer. I had to evaluate on UI design and how it will affect to the users.",
+        "photo": "Telebort.webp",
+        "name_and_date": "CSGURU @ Teleborts || 26-09-2026 to Now",
+        "role": "CSGURU @ Teleborts",
+        "description": "As a CSGURU, I have to ensure that the students understand the topic well while maintaining a fun and engaging classroom.",
         "highlights": [
-            "Write the code for Frontend using React and TailwindCSS",
-            "Fast delivery in clean and simple UI",
-            "Take initiative in UI design"
+            "Have to teach Website Development Course via Blocks",
+            "Learn to be more patient",
+            "Get new knowledge by teaching Mobile Development course",
+            "Get a deeper dive into React-Native"
         ]
     },
     {
         "id": 2,
         "photo": "NEOS.webp",
-        "name_and_date": "Web Dev @ NEOS || 15-05-2026",
+        "name_and_date": "Web Dev @ NEOS || 17-02-2026 to 17-05-2026",
         "role": "Web Developer @ NEOS",
         "description": "My Role is to keep in charge of making the website for NEOS.",
         "highlights": [
@@ -26,15 +27,14 @@
     },
     {
         "id": 3,
-        "photo": "Telebort.webp",
-        "name_and_date": "CSGURU @ Teleborts || 15-05-2026",
-        "role": "CSGURU @ Teleborts",
-        "description": "As a CSGURU, I have to ensure that the students understand the topic well while maintaining a fun and engaging classroom.",
+        "photo": "Hackathon.webp",
+        "name_and_date": "BuildWithAiKL Hackathon || 15-05-2026",
+        "role": "Frontend Developer",
+        "description": "Worked as a Frontend Developer. I had to evaluate on UI design and how it will affect to the users.",
         "highlights": [
-            "Have to teach Website Development Course via Blocks",
-            "Learn to be more patient",
-            "Get new knowledge by teaching Mobile Development course",
-            "Get a deeper dive into React-Native"
+            "Write the code for Frontend using React and TailwindCSS",
+            "Fast delivery in clean and simple UI",
+            "Take initiative in UI design"
         ]
     }
 ]

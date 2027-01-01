@@ -59,7 +59,7 @@
         "photo": "",
         "name": "Portfolio Website",
         "description": "A personal portfolio website that showcases my projects, skills, and experience. The website features a clean and modern design, with sections for about me, projects, and contact information.",
-        "techstacks": ["React.png", "TailwindCSS.png", "Github Pages.png"],
+        "techstacks": ["React.png", "TailwindCSS.png", "GithubPages.png"],
         "highlights": [
             "The Interface featured simple and luxurious design with a focus on user experience.",
             "Implemented a responsive design that works well on both desktop and mobile devices.",
