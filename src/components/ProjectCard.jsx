@@ -37,7 +37,7 @@ export default function ProjectCard({ project, index, projectsLength }) {
                                 {project.techstacks.map((techstack) => (
                                     <img
                                         key={techstack}
-                                        src={`/tech_images/${techstack}`}
+                                        src={`/portfolio/tech_images/${techstack}`}
                                         alt={techstack}
                                     />
                                 ))}

@@ -147,7 +147,7 @@ export default function Home() {
                                 <motion.img
                                     data-rolling-star
                                     className="absolute left-[-9%] top-[-10%] z-0"
-                                    src="/Star.svg"
+                                    src="/portfolio/Star.svg"
                                     alt=""
                                     aria-hidden="true"
                                 />
@@ -181,7 +181,7 @@ export default function Home() {
                         <img
                             loading="lazy"
                             className="h-full lg:object-cover"
-                            src={"/man-blue.png"}
+                            src={"/portfolio/man-blue.png"}
                             alt="Profile"
                         />
                     </div>
