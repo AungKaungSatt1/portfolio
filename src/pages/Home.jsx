@@ -1,14 +1,23 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import {
+    useContext,
+    useEffect,
+    useLayoutEffect,
+    useRef,
+    useState,
+} from "react";
 import { GithubLogo, LinkedinLogo } from "phosphor-react";
 import Navbar from "../components/Navbar";
 import About from "./About";
 import Projects from "./Projects";
-import Footer from "../components/Footer";
 import { motion, useAnimate } from "motion/react";
+import Contact from "./Contact";
+import { AppContext } from "../App";
+import { Link } from "react-router-dom";
 
 const phrases = ["I'm Jake", "I'm a Web Dev"];
 
 export default function Home() {
+    const { homeRef } = useContext(AppContext);
     const [scope, animate] = useAnimate();
     const [phraseIndex, setPhraseIndex] = useState(0);
     const [phraseWidths, setPhraseWidths] = useState([]);
@@ -87,11 +96,11 @@ export default function Home() {
     return (
         <>
             <Navbar />
-            <main className="py-7.5">
+            <main className="py-7.5" ref={homeRef}>
                 {/* Hero Section */}
-                <section className="h-[35.25em] grid grid-cols-12 gap-7.5 sticky top-0">
-                    <div className="col-span-6 flex flex-col justify-center items-end h-full w-full">
-                        <div className="h-[50%] flex flex-col gap-7">
+                <section className="h-[35.25em] flex flex-wrap md:gap-7.5 gap-0 justify-center sticky top-0">
+                    <div className="col-span-6 flex flex-col justify-center items-center md:items-end h-full w-full lg:text-start md:text-center text-center md:w-125 lg:w-135.5">
+                        <div className="h-[50%] flex flex-col items-center md:items-center lg:items-start gap-7">
                             <span className="text-[16px] opacity-60">
                                 Kuala Lumpur • Malaysia
                             </span>
@@ -151,18 +160,27 @@ export default function Home() {
                                 Contact Me
                             </button>
                             <span className="flex gap-5">
-                                <a href="">
+                                <Link
+                                    to="https://github.com/AungKaungSatt1"
+                                    rel="noopener reference"
+                                    target="_blank"
+                                >
                                     <GithubLogo size="2em" />
-                                </a>
-                                <a href="">
+                                </Link>
+                                <Link
+                                    to="https://www.linkedin.com/in/aung-kaung-satt-2474772b7"
+                                    rel="noopener reference"
+                                    target="_blank"
+                                >
                                     <LinkedinLogo size="2em" />
-                                </a>
+                                </Link>
                             </span>
                         </div>
                     </div>
-                    <div className="col-span-6 flex items-end justify-center h-full w-full">
+                    <div className="col-span-6 hidden items-end justify-center h-0 md:h-0 lg:h-full md:hidden lg:block md:w-100 lg:w-175">
                         <img
-                            className="h-170"
+                            loading="lazy"
+                            className="h-full lg:object-cover"
                             src={"/man-blue.png"}
                             alt="Profile"
                         />
@@ -170,7 +188,7 @@ export default function Home() {
                 </section>
                 <About />
                 <Projects />
-                <Footer />
+                <Contact />
             </main>
         </>
     );

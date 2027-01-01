@@ -17,7 +17,7 @@
             "Developed a backend API using ExpressJS and MongoDB to handle recipe data.",
             "Used websocket to provide real-time updates for recipe searches and user interactions."
         ],
-        "github": ""
+        "github": "https://github.com/AungKaungSatt1/easy-recipes"
     },
     {
         "id": 2,
@@ -38,7 +38,7 @@
             "Created a responsive and visually appealing user interface using React, TailwindCSS and ShadCN-UI.",
             "Designed and implemented a scalable backend architecture using ExpressJS and MongoDB."
         ],
-        "github": ""
+        "github": "https://github.com/AungKaungSatt1/Social"
     },
     {
         "id": 3,
@@ -52,7 +52,7 @@
             "Implemented a watchlist feature that allows users to save their favorite movies for later viewing.",
             "Optimized the application for performance and SEO using NextJS features like server-side rendering and static site generation."
         ],
-        "github": ""
+        "github": "https://github.com/AungKaungSatt1/Next-Movies"
     },
     {
         "id": 4,
@@ -66,6 +66,6 @@
             "Showcased my projects and skills in a visually appealing way using React and TailwindCSS.",
             "Deployed the website using Github Pages for easy access and sharing."
         ],
-        "github": ""
+        "github": "https://github.com/AungKaungSatt1/portfolio"
     }
 ]

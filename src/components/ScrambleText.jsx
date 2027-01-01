@@ -8,6 +8,7 @@ export default function ScrambleText({
     prop_text,
     CYCLE_PER_LETTER,
     SHUFFLE_TIME,
+    delay,
 }) {
     const intervalRef = useRef(null); // Reference to the interval for clearing it later
 
@@ -21,30 +22,32 @@ export default function ScrambleText({
     const scrumble = () => {
         let pos = 0;
 
-        intervalRef.current = setInterval(() => {
-            const scrumbled = TARGET_TEXT.split("")
-                .map((chars, index) => {
-                    if (pos / cyclePerLetter > index) {
-                        return chars;
-                    }
+        setTimeout(() => {
+            intervalRef.current = setInterval(() => {
+                const scrumbled = TARGET_TEXT.split("")
+                    .map((chars, index) => {
+                        if (pos / cyclePerLetter > index) {
+                            return chars;
+                        }
 
-                    const randomCharIndex = Math.floor(
-                        Math.random() * CHARS.length,
-                    );
-                    const randomChar = CHARS[randomCharIndex];
+                        const randomCharIndex = Math.floor(
+                            Math.random() * CHARS.length,
+                        );
+                        const randomChar = CHARS[randomCharIndex];
 
-                    return randomChar;
-                })
-                .join("");
+                        return randomChar;
+                    })
+                    .join("");
 
-            // increase the pos
-            setText(scrumbled);
-            pos++;
+                // increase the pos
+                setText(scrumbled);
+                pos++;
 
-            if (pos >= TARGET_TEXT.length * cyclePerLetter) {
-                stopScramble(); //we will create later
-            }
-        }, shuffleTime);
+                if (pos >= TARGET_TEXT.length * cyclePerLetter) {
+                    stopScramble(); //we will create later
+                }
+            }, shuffleTime);
+        }, delay);
     };
     // Stop ANimation
     const stopScramble = () => {
@@ -58,7 +61,6 @@ export default function ScrambleText({
             onViewportLeave={stopScramble}
             style={{
                 display: "inline-block",
-                overflow: "hidden",
             }}
         >
             <span>{text}</span>

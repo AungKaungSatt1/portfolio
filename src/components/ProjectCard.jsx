@@ -1,4 +1,5 @@
 import { GithubLogo } from "phosphor-react";
+import { Link } from "react-router-dom";
 
 export default function ProjectCard({ project, index, projectsLength }) {
     return (
@@ -13,7 +14,7 @@ export default function ProjectCard({ project, index, projectsLength }) {
             data-aos-duration={1000}
         >
             <div
-                className="flex gap-10"
+                className="flex flex-wrap lg:flex-nowrap md:flex-wrap gap-10"
                 style={{ marginInline: "auto", marginBottom: "3em" }}
             >
                 <div className="w-full">
@@ -22,6 +23,7 @@ export default function ProjectCard({ project, index, projectsLength }) {
                             src={`/projects_images/${project.photo}`}
                             alt={project.name}
                             className="w-full"
+                            loading="lazy"
                             style={{
                                 marginBottom: "60px",
                                 borderRadius: "10px",
@@ -81,7 +83,10 @@ export default function ProjectCard({ project, index, projectsLength }) {
                             </li>
                         ))}
                     </ul>
-                    <button
+                    <Link
+                        to={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="*:inline-block bg-(--secondary-color) rounded-full text-center text-(--primary-color) cursor-pointer hover:bg-(--additional-color) duration-300 ease-in-out transition-all"
                         style={{
                             paddingBlock: "10px",
@@ -89,7 +94,7 @@ export default function ProjectCard({ project, index, projectsLength }) {
                         }}
                     >
                         <GithubLogo size="1.5em" /> Github
-                    </button>
+                    </Link>
                 </div>
             </div>
             <p

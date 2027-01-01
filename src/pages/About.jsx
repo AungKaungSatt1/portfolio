@@ -1,11 +1,16 @@
+import { useContext } from "react";
 import CarouselItem from "../components/CarouselItem";
 import ScrambleText from "../components/ScrambleText";
 import data from "../data/experiences.json";
+import { AppContext } from "../App";
+import { motion } from "motion/react";
 
 export default function About() {
+    const { aboutRef } = useContext(AppContext);
+
     return (
         <>
-            <section className="sticky z-10">
+            <section ref={aboutRef} className="sticky z-10">
                 <div
                     className="h-25 bg-(--secondary-color)"
                     style={{
@@ -13,8 +18,8 @@ export default function About() {
                         borderTopRightRadius: "100%",
                     }}
                 ></div>
-                <div className="h-173 bg-(--secondary-color) flex justify-center items-center flex-col">
-                    <h1 className="text-[3.2em]/[1.5em] text-center w-[80%] text-white h-[70%]">
+                <div className="h-173 md:h-200 lg:h-173 bg-(--secondary-color) flex justify-center items-center flex-col">
+                    <h1 className="text-[1.6em]/[1.5em] md:text-[2.3em]/[1.5em] lg:text-[3.2em]/[1.5em] text-center w-[80%] text-white h-[70%]">
                         <ScrambleText prop_text={"Build"} />{" "}
                         <strong>
                             <ScrambleText
@@ -74,20 +79,28 @@ export default function About() {
                     </div>
                 </div>
             </section>
-            <section className="bg-(--additional-color-2) h-[35.25em] text-white relative z-20 ">
+            <section className="bg-(--additional-color-2) lg:h-[35.25em] md:h-[40em] h-[35.25em] text-white relative z-20 ">
                 <div
-                    className="flex justify-between w-[90%]"
-                    style={{ padding: "30px", margin: "auto" }}
+                    className="flex justify-center md:justify-between lg:justify-between w-[90%]"
+                    style={{ padding: "50px", margin: "auto" }}
                 >
                     <h1 className="stylish-title text-[1.8em]">Experiences</h1>
-                    <p>Milestones</p>
+                    <p className="hidden md:inline-block lg:inline-block">
+                        Milestones
+                    </p>
                 </div>
-                <h1 className="stroked-text">Experiences</h1>
+                <motion.h1
+                    initial={{ opacity: 0, marginTop: "100px" }}
+                    whileInView={{ margin: 0, opacity: 1 }}
+                    className="stroked-text text-[3em] md:text-[6em]  lg:text-[10em]"
+                >
+                    Experiences
+                </motion.h1>
                 <div
                     className="absolute inset-x-0 w-full overflow-x-auto scrollbar-hide"
                     data-aos="fade-up"
-                    data-aos-delay="300"
-                    data-aos-duration="1000"
+                    data-aos-delay="500"
+                    data-aos-duration="700"
                     data-aos-easing="ease-in-out"
                 >
                     <div
