@@ -39,19 +39,19 @@ export default function About() {
                     <div className="whitespace-nowrap overflow-hidden text-white bg-(--primary-color) backdrop-opacity-80 w-[30em] items-center justify-center">
                         <div className="*:object-contain group *:inline-block">
                             <img
-                                src="/skill_images/React.png"
+                                src="/portfolio/skill_images/React.png"
                                 alt="React Icon"
                             />
                             <img
-                                src="/skill_images/TailwindCSS.png"
+                                src="/portfolio/skill_images/TailwindCSS.png"
                                 alt="TailwindCSS Icon"
                             />
                             <img
-                                src="/skill_images/ExpressJS.png"
+                                src="/portfolio/skill_images/ExpressJS.png"
                                 alt="ExpressJS Icon"
                             />
                             <img
-                                src="/skill_images/MongoDB.png"
+                                src="/portfolio/skill_images/MongoDB.png"
                                 alt="MongoDB Icon"
                             />
                         </div>
@@ -60,19 +60,19 @@ export default function About() {
                             className="*:object-contain group *:inline-block"
                         >
                             <img
-                                src="/skill_images/React.png"
+                                src="/portfolio/skill_images/React.png"
                                 alt="React Icon"
                             />
                             <img
-                                src="/skill_images/TailwindCSS.png"
+                                src="/portfolio/skill_images/TailwindCSS.png"
                                 alt="TailwindCSS Icon"
                             />
                             <img
-                                src="/skill_images/ExpressJS.png"
+                                src="/portfolio/skill_images/ExpressJS.png"
                                 alt="ExpressJS Icon"
                             />
                             <img
-                                src="/skill_images/MongoDB.png"
+                                src="/portfolio/skill_images/MongoDB.png"
                                 alt="MongoDB Icon"
                             />
                         </div>

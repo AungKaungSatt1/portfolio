@@ -20,7 +20,7 @@ export default function ProjectCard({ project, index, projectsLength }) {
                 <div className="w-full">
                     {project.photo && (
                         <img
-                            src={`/projects_images/${project.photo}`}
+                            src={`/portfolio/projects_images/${project.photo}`}
                             alt={project.name}
                             className="w-full"
                             loading="lazy"

@@ -10,7 +10,7 @@ export default function Navbar() {
             <img
                 className="cursor-pointer"
                 onClick={() => homeRef.current.scrollIntoView()}
-                src="/Logo.svg"
+                src="/portfolio/Logo.svg"
                 alt="Logo"
             />
             <ul className="flex gap-4 font-semibold text-(--additional-color-2) *:cursor-pointer *:hover:text-(--secondary-color) *:transition-all *:duration-300">

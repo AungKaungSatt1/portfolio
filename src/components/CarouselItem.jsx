@@ -27,7 +27,7 @@ export default function CarouselItem({ data }) {
             </div>
             <img
                 className="object-cover md:w-full lg:w-92.5 h-25 md:h-50 lg:h-139.75"
-                src={`/experiences_images/${data.photo}`}
+                src={`/portfolio/experiences_images/${data.photo}`}
                 alt={`${data.photo}`}
             />
         </div>
